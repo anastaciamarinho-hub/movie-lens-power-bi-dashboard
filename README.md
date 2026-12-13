@@ -1,11 +1,11 @@
 # Movie Lens: Movie Talkies: Classic
 
-An interactive Power BI report exploring classic movies released through 2000 and the audiences who rated them. Created for the SEIS 632 Data Analytics & Visualization project by **Monika Sakariya** and **Ana Marinho**.
+An interactive Power BI report exploring classic movies released through 2000 and the audiences who rated them. Created for the SEIS 632 Data Analytics & Visualization project by **Ana Marinho**.
 
 ## Files
 
-- [`Movie_Lens_Monika_Sakariya_Anastacia_Marinho.pbix`](Movie_Lens_Monika_Sakariya_Anastacia_Marinho.pbix) — editable Power BI report. Download it and open it with Power BI Desktop.
-- [`Movie_Lens_Monika_Sakariya_Anastacia_Marinho_Presentation.pdf`](Movie_Lens_Monika_Sakariya_Anastacia_Marinho_Presentation.pdf) — five-page project presentation and report overview.
+- [`Movie_Lens.pbix`](Movie_Lens.pbix) — editable Power BI report. Download it and open it with Power BI Desktop.
+- [`Movie_Lens.pdf`](Movie_Lens.pdf) — five-page project presentation and report overview.
 
 ## What the report explores
 
